@@ -1,0 +1,2 @@
+F:\Power App\PersonalProject\MergePDFpcf\obj\Debug\MergePDFpcf.pcfproj.AssemblyReference.cache
+F:\Power App\PersonalProject\MergePDFpcf\obj\Debug\MergePDFpcf.pcfproj.CoreCompileInputs.cache
